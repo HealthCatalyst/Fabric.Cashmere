@@ -95,7 +95,7 @@
     "@types/yargs": "^15.0.5",
     "@typescript-eslint/eslint-plugin": "^8.0.0",
     "@typescript-eslint/parser": "^8.0.0",
-    "baseline-browser-mapping": "^2.9.19",
+    "baseline-browser-mapping": "^2.11.42",
     "chalk": "^2.3.0",
     "change-case": "^3.0.2",
     "codelyzer": "^6.0.0",
