@@ -71,8 +71,8 @@
     "zone.js": "~0.15.0"
   },
   "devDependencies": {
-    "@angular-builders/custom-webpack": "^21.0.3",
-    "@angular-devkit/build-angular": "^21.2.11",
+    "@angular-builders/custom-webpack": "^22.0.1",
+    "@angular-devkit/build-angular": "^22.3.1",
     "@angular-eslint/eslint-plugin": "^21.4.0",
     "@angular/cli": "^21.2.11",
     "@angular/compiler-cli": "21.2.13",
